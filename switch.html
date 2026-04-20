@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Switch</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="../projets.html" class="nav-link">Projets</a>
+                <a href="../documentation.html" class="nav-link active">Documentation</a>
+                <a href="../veille.html" class="nav-link">Veille Technologique</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content">
+            <h1><i class="fas fa-network-wired"></i> Switch</h1>
+            <p>Commutation de niveau 2</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="doc-detail">
+                <h2>Introduction au Switch</h2>
+                <p>Un switch est un équipement réseau de niveau 2 qui interconnecte les dispositifs dans un réseau local en utilisant les adresses MAC.</p>
+                
+                <h3>Concepts clés :</h3>
+                <ul>
+                    <li><strong>Table MAC :</strong> Apprentissage des adresses</li>
+                    <li><strong>VLAN :</strong> Segmentation logique</li>
+                    <li><strong>Spanning Tree :</strong> Prévention des boucles</li>
+                    <li><strong>Port Security :</strong> Sécurité des ports</li>
+                    <li><strong>Trunking :</strong> Transport multi-VLAN</li>
+                </ul>
+
+                <h3>Avantages :</h3>
+                <ul>
+                    <li>Performance élevée</li>
+                    <li>Segmentation du trafic</li>
+                    <li>Sécurité améliorée</li>
+                    <li>QoS (Quality of Service)</li>
+                    <li>Administration centralisée</li>
+                </ul>
+
+                <div class="pdf-section">
+                    <h3>Documentation complète</h3>
+                    <div class="pdf-download">
+                        <p>La documentation PDF sera bientôt disponible.</p>
+                        <button class="btn btn-primary" disabled>
+                            <i class="fas fa-download"></i> Télécharger la documentation PDF (Bientôt disponible)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="../index.html">Accueil</a>
+                    <a href="../projets.html">Projets</a>
+                    <a href="../veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufal.essaidi@example.com">naoufal.essaidi@example.com</a>
+                    <a href="https://github.com/" target="_blank">Mon GitHub</a>
+                    <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="../mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet M2L - Portfolio Naoufal ES-SAIDI</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .project-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .project-content h2 {
+            color: var(--primary-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+        .project-content h3 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .project-content p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        .intro-box {
+            background: linear-gradient(135deg, var(--light-bg) 0%, #fff 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--secondary-color);
+            margin-bottom: 2rem;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .feature-card {
+            background: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .feature-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .feature-card h4 i {
+            color: var(--secondary-color);
+        }
+        .feature-card p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .tech-item {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 500;
+        }
+        .schema-container {
+            margin: 2rem 0;
+            text-align: center;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .objectives-list {
+            list-style: none;
+            padding: 0;
+        }
+        .objectives-list li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            border-bottom: 1px solid #eee;
+        }
+        .objectives-list li:last-child {
+            border-bottom: none;
+        }
+        .objectives-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="../projets.html" class="nav-link active">Projets</a>
+                <a href="../documentation.html" class="nav-link">Documentation</a>
+                <a href="../competences.html" class="nav-link">Compétences</a>
+                <a href="../veille.html" class="nav-link">Veille Technologique</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh; background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); padding-top: 80px;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">Projet M2L</h1>
+            <p class="animate-slide-up">Infrastructure Réseau pour la Maison des Ligues de Lorraine</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="project-content animate-on-scroll">
+                
+                <div class="presentation-content" style="margin-bottom: 2rem;">
+                    <div class="presentation-image">
+                        <div class="image-wrapper">
+                            <img src="../images/maison des ligue.png" alt="Maison des Ligues de Lorraine" style="width: 250px; height: 250px; object-fit: contain; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,0.2); background: white;">
+                        </div>
+                    </div>
+                </div>
+
+                <h2><i class="fas fa-info-circle"></i> Contexte</h2>
+                <div class="intro-box">
+                    <p><strong>Période :</strong> Octobre 2023 – Juin 2024</p>
+                    <p>Dans le cadre de ce projet pédagogique, j'ai conçu et déployé l'infrastructure réseau complète de la Maison des Ligues de Lorraine (M2L). L'objectif principal était d'optimiser la gestion des services internes tout en garantissant une sécurité optimale de l'ensemble de l'infrastructure.</p>
+                    <p>Ce projet visait à créer une architecture réseau évolutive et robuste, capable de répondre aux besoins actuels et futurs de l'organisation.</p>
+                </div>
+
+                <h3>Schéma du réseau M2L</h3>
+                <div class="schema-container">
+                    <img src="../images/Schema réseau m2l.png" alt="Schéma réseau M2L" style="max-width: 100%; border-radius: 10px;">
+                </div>
+
+                <h2><i class="fas fa-project-diagram"></i> Infrastructure existante de M2L</h2>
+                <div class="intro-box">
+                    <p>La M2L dispose actuellement d'un <strong>réseau commun</strong> aux ligues et à l'administration, d'un <strong>réseau de type DMZ</strong> dans lequel on trouve un ensemble de serveurs accessibles depuis l'extérieur, ainsi que d'une <strong>connexion à internet</strong>.</p>
+                </div>
+
+                <h2><i class="fas fa-building"></i> Présentation du projet Sport Assur</h2>
+                <div class="intro-box">
+                    <p>Dans le cadre de la fourniture de services aux différentes ligues sportives régionales, le Conseil Régional de Lorraine a décidé d'implanter sur le site de M2L le siège d'une nouvelle société nommée <strong>« Sport Assur »</strong>. Cet assureur national pour les sportifs propose une large gamme de contrats d'assurance spécialement dédiés aux clubs sportifs et aux licenciés : responsabilité civile, accident, assurance de locaux, etc.</p>
+                    <p>Cette société, née du rachat et de la fusion de deux sociétés d'assurance, emploie 70 salariés à son siège. Un nouveau bâtiment a été construit à côté de ceux de M2L pour héberger cette nouvelle entité, dont le réseau informatique est interconnecté avec celui de M2L afin d'utiliser son accès Internet.</p>
+                </div>
+
+                <h2><i class="fas fa-tasks"></i> Mission 1 : Recensement et chiffrage</h2>
+                <div class="intro-box">
+                    <p>Cette première mission consistait à effectuer le <strong>recensement de tous les éléments</strong> nécessaires au réseau informatique du nouveau bâtiment, ainsi qu'à établir une <strong>proposition chiffrée</strong> de tous les composants à acquérir.</p>
+                </div>
+                <div style="margin-top: 1rem; margin-bottom: 2rem;">
+                    <a href="../documents/Mission1-Equipement_M2L_Sport-Assur.xlsx" class="btn btn-primary" download><i class="fas fa-file-excel"></i> Mission1-Equipement_M2L_Sport-Assur</a>
+                    <a href="../documents/Mission1-Equipement_M2L_Sport-Assur.xlsx" class="btn btn-secondary" download><i class="fas fa-download"></i> Télécharger</a>
+                </div>
+
+                <h2><i class="fas fa-cog"></i> Mission 2 : Configuration réseau</h2>
+                <div class="intro-box">
+                    <p>La deuxième mission portait sur la <strong>configuration du commutateur Cisco 2960</strong> selon le cahier des charges défini. Le tableau ci-dessous présente la configuration des interfaces :</p>
+                </div>
+                
+                <div class="schema-container">
+                    <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                        <thead>
+                            <tr style="background: var(--gradient-primary); color: white;">
+                                <th style="padding: 1rem; border: 1px solid #ddd;">Interface</th>
+                                <th style="padding: 1rem; border: 1px solid #ddd;">Type</th>
+                                <th style="padding: 1rem; border: 1px solid #ddd;">ID</th>
+                                <th style="padding: 1rem; border: 1px solid #ddd;">Commentaire</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td style="padding: 0.8rem; border: 1px solid #ddd;">GigabitEthernet0/1</td><td style="padding: 0.8rem; border: 1px solid #ddd;">Trunk</td><td style="padding: 0.8rem; border: 1px solid #ddd;">–</td><td style="padding: 0.8rem; border: 1px solid #ddd;">Trunk pour tous les VLAN</td></tr>
+                            <tr style="background: #f9f9f9;"><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/1</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">301</td><td style="padding: 0.8rem; border: 1px solid #ddd;">M2L</td></tr>
+                            <tr><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/2</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">317</td><td style="padding: 0.8rem; border: 1px solid #ddd;">M2L DMZ</td></tr>
+                            <tr style="background: #f9f9f9;"><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/3</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">314</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VoIP</td></tr>
+                            <tr><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/4</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">318</td><td style="padding: 0.8rem; border: 1px solid #ddd;">M2L Wifi</td></tr>
+                            <tr style="background: #f9f9f9;"><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/5</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">319</td><td style="padding: 0.8rem; border: 1px solid #ddd;">M2L Sport-Assur</td></tr>
+                            <tr><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/6</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">352</td><td style="padding: 0.8rem; border: 1px solid #ddd;">BTS SIO Classe</td></tr>
+                            <tr style="background: #f9f9f9;"><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/7</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">134</td><td style="padding: 0.8rem; border: 1px solid #ddd;">BTSSIO Wifi</td></tr>
+                            <tr><td style="padding: 0.8rem; border: 1px solid #ddd;">FastEthernet0/8</td><td style="padding: 0.8rem; border: 1px solid #ddd;">VLAN</td><td style="padding: 0.8rem; border: 1px solid #ddd;">1</td><td style="padding: 0.8rem; border: 1px solid #ddd;">Administration</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="intro-box" style="margin-top: 1.5rem;">
+                    <p>Cette mission comprenait également la <strong>découverte de l'infrastructure existante</strong> avec l'élaboration du plan d'adressage réseau et le calcul des plages d'adresses IP des différents VLAN. J'ai ensuite procédé à l'<strong>intégration des PC</strong> dans les VLAN existants et effectué les tests de connectivité.</p>
+                    <p>La configuration du switch Cisco 2960 a permis l'accès aux différents VLAN (M2L, DMZ, VoIP, Wifi, Sport-Assur, BTS SIO). La configuration a été <strong>sauvegardée sur le serveur TFTP</strong> de M2L pour garantir sa pérennité.</p>
+                </div>
+
+                <div style="margin-top: 1rem; margin-bottom: 2rem;">
+                    <a href="../documents/Plan-adressage_M2l.xlsx" class="btn btn-primary" download><i class="fas fa-file-excel"></i> Plan-adressage_M2l</a>
+                    <a href="../documents/Plan-adressage_M2l.xlsx" class="btn btn-secondary" download><i class="fas fa-download"></i> Télécharger</a>
+                </div>
+
+                <h3>Documentation technique Mission 2</h3>
+                <div class="pdf-container" style="margin-bottom: 2rem;">
+                    <iframe src="../documents/Mission2-M2l.pdf" width="100%" height="600px" style="border: none; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);"></iframe>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <a href="../documents/Mission2-M2l.pdf" class="btn btn-primary" download><i class="fas fa-file-pdf"></i> Mission2-M2l</a>
+                    <a href="../documents/Mission2-M2l.pdf" class="btn btn-secondary" download><i class="fas fa-download"></i> Télécharger</a>
+                </div>
+
+                <h2><i class="fas fa-server"></i> Mission 3 : Services web</h2>
+                <div class="intro-box">
+                    <p>La troisième mission portait sur la mise en place des services web. J'ai commencé par la <strong>création d'un conteneur LXC Debian</strong> sur Proxmox, puis j'ai configuré un <strong>serveur LAMP</strong> complet (Apache, MariaDB, PHP, PhpMyAdmin).</p>
+                    <p>Ce serveur a été conçu pour héberger <strong>deux applications web</strong>. Pour faciliter les mises à jour, j'ai configuré un <strong>accès FTP/VSFTP/GIT</strong> permettant une gestion efficace des versions.</p>
+                    <p>Une fois le serveur web configuré, il a été placé dans le <strong>VLAN M2L-DMZ</strong> en respectant le plan d'adressage établi. Enfin, j'ai créé les <strong>enregistrements DNS nécessaires</strong> pour que chacune des deux applications dispose d'un nom DNS dans le domaine M2L.</p>
+                </div>
+
+                <h3>Documentation technique Mission 3</h3>
+                <div class="pdf-container" style="margin-bottom: 2rem;">
+                    <iframe src="../documents/Mission 3.pdf" width="100%" height="600px" style="border: none; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);"></iframe>
+                </div>
+                <div style="margin-top: 1rem; margin-bottom: 2rem;">
+                    <a href="../documents/Mission 3.pdf" class="btn btn-primary" download><i class="fas fa-file-pdf"></i> Mission 3</a>
+                    <a href="../documents/Mission 3.pdf" class="btn btn-secondary" download><i class="fas fa-download"></i> Télécharger</a>
+                </div>
+
+                            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="../index.html">Accueil</a>
+                    <a href="../projets.html">Projets</a>
+                    <a href="../veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="../mentions-legales.html">Mentions Légales</a>
+                    <a href="../conditions-utilisation.html">Conditions d'utilisation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

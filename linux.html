@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Linux</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="../projets.html" class="nav-link">Projets</a>
+                <a href="../documentation.html" class="nav-link active">Documentation</a>
+                <a href="../veille.html" class="nav-link">Veille Technologique</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content">
+            <h1><i class="fab fa-linux"></i> Linux</h1>
+            <p>Système d'exploitation open source</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="doc-detail">
+                <h2>Introduction à Linux</h2>
+                <p>Linux est un système d'exploitation open source basé sur Unix, largement utilisé pour les serveurs.</p>
+                
+                <h3>Concepts clés :</h3>
+                <ul>
+                    <li><strong>Distributions :</strong> Ubuntu, Debian, RedHat, CentOS</li>
+                    <li><strong>Shell :</strong> Bash, ligne de commande</li>
+                    <li><strong>Système de fichiers :</strong> ext4, permissions</li>
+                    <li><strong>Gestion des paquets :</strong> apt, yum, dnf</li>
+                    <li><strong>Services :</strong> systemd, init.d</li>
+                </ul>
+
+                <h3>Avantages :</h3>
+                <ul>
+                    <li>Open source et gratuit</li>
+                    <li>Stabilité et sécurité</li>
+                    <li>Personnalisation complète</li>
+                    <li>Performance optimale</li>
+                    <li>Large communauté de support</li>
+                </ul>
+
+                <div class="pdf-section">
+                    <h3>Documentation complète</h3>
+                    <div class="pdf-download">
+                        <p>La documentation PDF sera bientôt disponible.</p>
+                        <a href='../documents/linux.pdf' target='_blank' class='btn btn-primary' class="btn btn-primary" >
+                            <i class="fas fa-download"></i> Télécharger la documentation PDF (Bientôt disponible)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="../index.html">Accueil</a>
+                    <a href="../projets.html">Projets</a>
+                    <a href="../veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="../mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context CUB - Portfolio Naoufal ES-SAIDI</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .project-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .project-content h2 {
+            color: var(--primary-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+        .project-content h3 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .project-content p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        .schema-container {
+            margin: 2rem 0;
+            text-align: center;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .schema-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .schema-container p {
+            margin-top: 1rem;
+            font-style: italic;
+            color: #666;
+        }
+        .address-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .address-table th {
+            background: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: left;
+        }
+        .address-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        .address-table tr:hover {
+            background: #f8f9fa;
+        }
+        .work-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+            counter-reset: work-counter;
+        }
+        .work-item {
+            background: var(--light-bg);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary-color);
+            transition: all 0.3s ease;
+            counter-increment: work-counter;
+            position: relative;
+        }
+        .work-item::before {
+            content: counter(work-counter) ".";
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-right: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .work-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .work-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .work-item a:hover {
+            color: var(--secondary-color);
+        }
+        .work-item i {
+            color: var(--secondary-color);
+        }
+        .intro-box {
+            background: linear-gradient(135deg, var(--light-bg) 0%, #fff 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--secondary-color);
+            margin-bottom: 2rem;
+        }
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+        }
+        .benefits-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .benefits-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="../projets.html" class="nav-link active">Projets</a>
+                <a href="../documentation.html" class="nav-link">Documentation</a>
+                <a href="../competences.html" class="nav-link">Compétences</a>
+                <a href="../veille.html" class="nav-link">Veille Technologique</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh; background: var(--gradient-primary); padding-top: 80px;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">Context CUB</h1>
+            <p class="animate-slide-up">Infrastructure réseau de l'agence de Marrakech</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="project-content animate-on-scroll">
+                
+                <div class="presentation-content" style="margin-bottom: 2rem;">
+                    <div class="presentation-image">
+                        <div class="image-wrapper">
+                            <img src="../images/cub.jpg" alt="Projet CUB" style="width: 250px; height: 250px; object-fit: cover; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                        </div>
+                    </div>
+                </div>
+
+                <h2><i class="fas fa-info-circle"></i> Introduction générale</h2>
+                <div class="intro-box">
+                    <p>Dans le cadre de la mise en place et de l'administration du système d'information de la société <strong>CUB</strong>, il est nécessaire de concevoir une architecture réseau cohérente, sécurisée et évolutive pour l'ensemble de ses agences. Cette étude s'inscrit dans une démarche de standardisation des infrastructures tout en tenant compte des spécificités locales de chaque site.</p>
+                    <p>L'agence de <strong>Marrakech</strong> constitue l'un des sites distants du groupe et doit disposer d'une infrastructure réseau autonome, sécurisée et interconnectée au siège social de Paris. Ce document présente le <strong>contexte général de l'entreprise CUB</strong>, le <strong>schéma logique du réseau</strong>, ainsi que le <strong>plan d'adressage IP</strong> spécifique à l'agence de Marrakech.</p>
+                </div>
+
+                <h2><i class="fas fa-project-diagram"></i> Schéma logique du réseau de CUB</h2>
+                <div class="schema-container">
+                    <img src="../images/schema-cub.png" alt="Schéma logique du réseau de CUB">
+                    <p>Architecture réseau complète de l'agence de Marrakech avec ses différents VLANs et équipements</p>
+                </div>
+
+                <h2><i class="fas fa-table"></i> Plan d'adressage – Agence de Marrakech</h2>
+                <p>L'agence de Marrakech dispose de plusieurs VLANs permettant d'assurer la <strong>sécurité</strong>, la <strong>segmentation des flux réseau</strong> et la <strong>gestion des services</strong>.</p>
+                
+                <table class="address-table">
+                    <thead>
+                        <tr>
+                            <th>Agence</th>
+                            <th>ID VLAN</th>
+                            <th>Sous-réseau</th>
+                            <th>Adresse IP du firewall Stormshield</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="4"><strong>Marrakech</strong></td>
+                            <td>342</td>
+                            <td><strong>DMZ :</strong> 172.16.13.0/24</td>
+                            <td><strong>dmz :</strong> 172.16.13.254</td>
+                        </tr>
+                        <tr>
+                            <td>343</td>
+                            <td><strong>SERVEURS :</strong> 172.16.33.0/24</td>
+                            <td><strong>srv :</strong> 172.16.33.254</td>
+                        </tr>
+                        <tr>
+                            <td>344</td>
+                            <td><strong>LAN :</strong> 192.168.13.0/24</td>
+                            <td><strong>in/lan :</strong> 192.168.13.254</td>
+                        </tr>
+                        <tr>
+                            <td>302</td>
+                            <td><strong>WAN :</strong> 192.168.229.0/24</td>
+                            <td><strong>out :</strong> 192.168.229.42</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Cette organisation permet :</p>
+                <ul class="benefits-list">
+                    <li>d'isoler les serveurs et services exposés dans une <strong>DMZ</strong></li>
+                    <li>de sécuriser le réseau interne (<strong>LAN</strong>)</li>
+                    <li>de garantir une communication fiable avec le siège via le <strong>WAN</strong></li>
+                </ul>
+
+                <h2><i class="fas fa-tasks"></i> Travaux réalisés dans le cadre du projet</h2>
+                <p>Dans le cadre de la mise en œuvre de l'infrastructure réseau et système de l'agence de Marrakech, les actions suivantes ont été réalisées :</p>
+                
+                <!-- Étape 1 : Services réseau de base -->
+                <h3 style="color: #B87333; margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.3rem;"><i class="fas fa-layer-group"></i> Étape 1 : Services réseau de base</h3>
+                <div class="work-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1rem;">
+                    <a href="../docs/dhcp.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-server" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Mise en place du service DHCP et agent relais</span>
+                    </a>
+                    <a href="../docs/dns.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-globe" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Déploiement du service DNS (ns0)</span>
+                    </a>
+                    </div>
+                <div style="display: flex; justify-content: center; margin-top: 1.5rem;">
+                    <a href="../docs/dns.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333; max-width: 400px;">
+                        <i class="fas fa-sync" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Mise en place du DNS récursif</span>
+                    </a>
+                </div>
+
+                <!-- Étape 2 : Sécurité et authentification -->
+                <h3 style="color: #B87333; margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.3rem;"><i class="fas fa-shield-alt"></i> Étape 2 : Sécurité et authentification</h3>
+                <div class="work-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1rem;">
+                    <a href="../docs/stormshield.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-shield-alt" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Configuration du pare-feu Stormshield</span>
+                    </a>
+                    <a href="../docs/active-directory.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-users-cog" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Configuration d'un domaine Active Directory</span>
+                    </a>
+                </div>
+
+                <!-- Étape 3 : Haute disponibilité -->
+                <h3 style="color: #B87333; margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.3rem;"><i class="fas fa-sync-alt"></i> Étape 3 : Haute disponibilité</h3>
+                <div class="work-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1rem;">
+                    <a href="../docs/dhcp.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-balance-scale" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">DHCP en Failover / Load-balancing</span>
+                    </a>
+                </div>
+
+                <!-- Étape 4 : Supervision -->
+                <h3 style="color: #B87333; margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.3rem;"><i class="fas fa-chart-line"></i> Étape 4 : Supervision</h3>
+                <div class="work-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1rem;">
+                    <a href="../docs/centreon.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-chart-line" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Supervision avec Centreon</span>
+                    </a>
+                    <a href="../docs/apache.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-code" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Supervision Apache2 & PHP</span>
+                    </a>
+                    </div>
+                <div style="display: flex; justify-content: center; margin-top: 1.5rem;">
+                    <a href="../docs/zabbix.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333; max-width: 350px;">
+                        <i class="fas fa-tachometer-alt" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Supervision avec Zabbix</span>
+                    </a>
+                </div>
+
+                <!-- Étape 5 : Gestion des accès privilégiés -->
+                <h3 style="color: #B87333; margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.3rem;"><i class="fas fa-key"></i> Étape 5 : Gestion des accès privilégiés</h3>
+                <div class="work-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+                    <a href="../docs/wallix-bastion.html" class="work-card" style="background: white; padding: 1.5rem 2rem; border-radius: 12px; text-decoration: none; color: #171717; display: flex; align-items: center; gap: 1.2rem; transition: all 0.3s ease; box-shadow: 0 3px 15px rgba(0,0,0,0.08); border-left: 4px solid #B87333;">
+                        <i class="fas fa-key" style="font-size: 1.8rem; color: #B87333;"></i>
+                        <span style="font-weight: 500;">Déploiement Wallix Bastion</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="../index.html">Accueil</a>
+                    <a href="../projets.html">Projets</a>
+                    <a href="../veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="../mentions-legales.html">Mentions Légales</a>
+                    <a href="../conditions-utilisation.html">Conditions d'utilisation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

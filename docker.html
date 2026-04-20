@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Docker</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="../projets.html" class="nav-link">Projets</a>
+                <a href="../documentation.html" class="nav-link active">Documentation</a>
+                <a href="../veille.html" class="nav-link">Veille Technologique</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content">
+            <h1><i class="fab fa-docker"></i> Docker</h1>
+            <p>Conteneurisation et déploiement d'applications</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="doc-detail">
+                <h2>Introduction à Docker</h2>
+                <p>Docker est une plateforme de conteneurisation qui permet de créer, déployer et exécuter des applications dans des conteneurs.</p>
+                
+                <h3>Concepts clés :</h3>
+                <ul>
+                    <li><strong>Images :</strong> Modèles en lecture seule pour créer des conteneurs</li>
+                    <li><strong>Conteneurs :</strong> Instances exécutables d'une image</li>
+                    <li><strong>Dockerfile :</strong> Fichier de configuration pour construire une image</li>
+                    <li><strong>Docker Hub :</strong> Registre cloud pour partager des images</li>
+                    <li><strong>Docker Compose :</strong> Outil pour applications multi-conteneurs</li>
+                </ul>
+
+                <h3>Avantages :</h3>
+                <ul>
+                    <li>Portabilité entre environnements</li>
+                    <li>Isolation des applications</li>
+                    <li>Déploiement rapide</li>
+                    <li>Utilisation efficace des ressources</li>
+                    <li>Scalabilité facilitée</li>
+                </ul>
+
+                <div class="pdf-section">
+                    <h3>Documentation complète</h3>
+                    <div class="pdf-download">
+                        <p>La documentation PDF sera bientôt disponible.</p>
+                        <a href='../documents/docker.pdf' target='_blank' class='btn btn-primary' class="btn btn-primary" >
+                            <i class="fas fa-download"></i> Télécharger la documentation PDF (Bientôt disponible)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="../index.html">Accueil</a>
+                    <a href="../projets.html">Projets</a>
+                    <a href="../veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="../mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+
+
+
