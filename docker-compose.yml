@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  portfolio:
+    build: .
+    container_name: portfolio-professionnel
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    # volumes:
+      # Optionnel: monter les fichiers en développement pour les modifications en temps réel
+      # - ./index.html:/usr/share/nginx/html/index.html
+      # - ./styles.css:/usr/share/nginx/html/styles.css
+      # - ./script.js:/usr/share/nginx/html/script.js
+    networks:
+      - portfolio-network
+    environment:
+      - NGINX_HOST=localhost
+      - NGINX_PORT=80
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.portfolio.rule=Host(`portfolio.localhost`)"
+      - "traefik.http.services.portfolio.loadbalancer.server.port=80"
+
+networks:
+  portfolio-network:
+    driver: bridge

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport de stage (1ère année) - Portfolio Naoufal ES-SAIDI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .project-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .project-content h2 {
+            color: var(--primary-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+        .project-content h3 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .project-content h4 {
+            color: var(--secondary-color);
+            margin-top: 1.2rem;
+            margin-bottom: 0.8rem;
+        }
+        .project-content p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        .intro-box {
+            background: linear-gradient(135deg, var(--light-bg) 0%, #fff 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--secondary-color);
+            margin-bottom: 2rem;
+        }
+        .week-section {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .week-section h3 {
+            color: var(--secondary-color);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+        .week-section h4 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        .activity-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .activity-list li {
+            padding: 0.6rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+            color: #555;
+            line-height: 1.6;
+        }
+        .activity-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9rem;
+            overflow-x: auto;
+            margin: 1rem 0;
+        }
+        .code-block code {
+            color: #a6e22e;
+        }
+        .problem-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0;
+        }
+        .problem-box strong {
+            color: #856404;
+        }
+        .solution-box {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 1rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1rem 0;
+        }
+        .solution-box strong {
+            color: #155724;
+        }
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .tech-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .tech-item:hover {
+            transform: translateY(-5px);
+        }
+        .tech-item i {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        .tech-item h4 {
+            margin: 0;
+            color: var(--primary-color);
+        }
+        .tech-item p {
+            margin: 0.5rem 0 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .project-structure {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 1.5rem;
+            border-radius: 10px;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9rem;
+            margin: 1.5rem 0;
+        }
+        .project-structure .folder {
+            color: #66d9ef;
+        }
+        .project-structure .file {
+            color: #a6e22e;
+        }
+        .project-structure .comment {
+            color: #75715e;
+        }
+        .date-badge {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="projets.html" class="nav-link active">Projets</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh; background: var(--gradient-primary); padding-top: 80px;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">Rapport de stage (1ère année)</h1>
+            <p class="animate-slide-up">Simulation de réseaux et protocole Diffie-Hellman avec OMNeT++ et NS-3</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="project-content">
+                
+                <h2><i class="fas fa-info-circle"></i> Présentation du stage</h2>
+                <div class="intro-box animate-on-scroll">
+                    <p>Stage de première année réalisé à la <strong>Faculté des Sciences et Techniques de l'Université de Limoges</strong>. Ce stage a porté sur l'installation et la prise en main de simulateurs de réseaux (<strong>OMNeT++</strong> et <strong>NS-3</strong>), puis sur la simulation d'un échange de clé <strong>Diffie-Hellman</strong> entre deux nœuds en présence d'un attaquant passif.</p>
+                    <p>L'objectif principal était de démontrer qu'un attaquant peut observer les messages échangés sans pouvoir déduire la clé secrète partagée entre les deux parties.</p>
+                </div>
+
+                <div class="animate-on-scroll" style="text-align: center; margin: 2rem 0;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;"><i class="fas fa-key"></i> Schéma du protocole Diffie-Hellman</h3>
+                    <img src="documents/DiffieHellman.png" alt="Schéma Diffie-Hellman" style="max-width: 100%; height: auto; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.15);">
+                </div>
+
+                <!-- SEMAINE 1 -->
+                <h2><i class="fas fa-calendar-week"></i> Semaine 1 : Découverte des simulateurs</h2>
+
+                <div class="week-section animate-on-scroll">
+                    <span class="date-badge">Lundi 2 et Mardi 3 Juin 2025</span>
+                    <h3><i class="fas fa-laptop-code"></i> I - Découverte du simulateur OMNeT++</h3>
+                    <ul class="activity-list">
+                        <li>Familiarisation avec l'interface : éditeur de code NED/C++, gestionnaire de projets, console de simulation</li>
+                        <li>Navigation dans les exemples fournis</li>
+                        <li>Compréhension de la structure d'un projet OMNeT++</li>
+                        <li>Initiation aux langages NED (Network Description Language) et C++ dans un contexte de simulation réseau</li>
+                    </ul>
+                </div>
+
+                <div class="week-section animate-on-scroll">
+                    <span class="date-badge">Mercredi 4 et Jeudi 5 Juin 2025</span>
+                    <h3><i class="fas fa-code"></i> II - Découverte du simulateur NS-3</h3>
+                    <ul class="activity-list">
+                        <li>Exploration du fonctionnement de ns-3 pour en comprendre les bases</li>
+                        <li>Découverte des scripts d'exemples (first.cc) : création de nœuds, configuration des liens, applications réseau</li>
+                        <li>Lecture de la documentation officielle</li>
+                        <li>Apprentissage de la compilation et exécution des simulations avec waf</li>
+                        <li>Utilisation des helpers et consultation des logs</li>
+                        <li>Exploration des applications de base (UdpEchoServer / UdpEchoClient)</li>
+                        <li>Modification de paramètres (débit, délai, nombre de nœuds) pour expérimenter</li>
+                    </ul>
+                </div>
+
+                <div class="week-section animate-on-scroll">
+                    <span class="date-badge">Vendredi 6 Juin 2025</span>
+                    <h3><i class="fas fa-balance-scale"></i> III - Choix du simulateur pour le projet</h3>
+                    <p>Après avoir exploré les deux simulateurs OMNeT++ et ns-3, j'ai choisi <strong>OMNeT++</strong> pour le projet de simulation d'échange de clé Diffie-Hellman.</p>
+                    
+                    <div class="solution-box">
+                        <strong>Raisons du choix :</strong>
+                        <ul>
+                            <li>Interface graphique facilitant la visualisation des échanges entre les nœuds</li>
+                            <li>Adapté aux simulations de protocoles de communication</li>
+                            <li>Permet de concevoir des modèles réseau pour l'analyse du protocole Diffie-Hellman</li>
+                            <li>NS-3 est plus complexe à prendre en main et moins visuel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- SEMAINE 2 et 3 -->
+                <h2><i class="fas fa-calendar-week"></i> Semaines 2 et 3 : Projet Diffie-Hellman</h2>
+
+                <div class="week-section animate-on-scroll">
+                    <h3><i class="fas fa-project-diagram"></i> IV - Création du projet Diffie-Hellman OMNeT++</h3>
+                    <ul class="activity-list">
+                        <li>Création d'un nouveau projet nommé <strong>DHS</strong> (Diffie-Hellman Simulation)</li>
+                        <li>Organisation du projet en deux dossiers : <code>src</code> pour les fichiers C++, <code>simulation</code> pour les fichiers .ned et omnetpp.ini</li>
+                    </ul>
+                    
+                    <div class="problem-box">
+                        <strong>Difficultés :</strong>
+                        <p>Au départ, les fichiers .ned étaient dans src, ce qui provoquait des erreurs de compilation (make: *** [Makefile:checkmakefiles] error 1).</p>
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution :</strong>
+                        <p>Configuration correcte des NED Source Folders dans les propriétés du projet : src décoché, simulation coché.</p>
+                    </div>
+                </div>
+
+                <div class="week-section animate-on-scroll">
+                    <h3><i class="fas fa-exchange-alt"></i> V - Implémentation des nœuds A et B</h3>
+                    <ul class="activity-list">
+                        <li>Initialisation du fichier .ned avec trois modules : A, B, E, connectés par des liens simples</li>
+                        <li>Écriture du fichier omnetpp.ini pour définir les connexions et les paramètres de simulation</li>
+                        <li>Création des modules A et B en C++</li>
+                        <li>Implémentation de l'échange de clé : clé publique générée (g^a, g^b), puis échange</li>
+                        <li>Clé secrète commune calculée : key = (g^b)^a</li>
+                    </ul>
+                </div>
+
+                <div class="week-section animate-on-scroll">
+                    <h3><i class="fas fa-user-secret"></i> VI - Ajout de l'attaquant E</h3>
+                    <ul class="activity-list">
+                        <li>Création d'un module E qui intercepte tous les messages entre A et B</li>
+                        <li>E affiche les clés publiques échangées mais ne peut déduire la clé secrète (manque a ou b)</li>
+                    </ul>
+                    
+                    <div class="problem-box">
+                        <strong>Problème de topologie :</strong>
+                        <p>Initialement, E ne recevait pas les messages.</p>
+                    </div>
+                    <div class="solution-box">
+                        <strong>Solution :</strong>
+                        <p>Modification du .ned pour faire transiter tous les messages via E.</p>
+                    </div>
+
+                    <h4>Déroulement de la simulation</h4>
+                    <ol>
+                        <li>A envoie sa clé publique g^a → E → B</li>
+                        <li>B envoie sa clé publique g^b → E → A</li>
+                        <li>A et B calculent la même clé secrète</li>
+                        <li>E affiche les deux clés publiques reçues, mais reste incapable de calculer la clé finale</li>
+                    </ol>
+                    <p><strong>Résultat :</strong> Bien qu'E puisse intercepter les valeurs g^a et g^b, il est incapable de retrouver la clé finale partagée, car il lui manque les exposants secrets a et b.</p>
+                </div>
+
+                <div class="week-section animate-on-scroll">
+                    <h3><i class="fas fa-folder-open"></i> Structure du projet</h3>
+                    <div class="project-structure">
+                        <span class="folder">Projet DHS/</span><br>
+                        │<br>
+                        ├── <span class="folder">src/</span> <span class="comment">--> Contient les fichiers C++ des modules A, B, E</span><br>
+                        │   ├── <span class="file">A.cc</span><br>
+                        │   ├── <span class="file">B.cc</span><br>
+                        │   └── <span class="file">E.cc</span><br>
+                        │<br>
+                        ├── <span class="folder">simulation/</span> <span class="comment">--> Contient les fichiers de description réseau</span><br>
+                        │   ├── <span class="file">DiffieHellman.ned</span><br>
+                        │   └── <span class="file">omnetpp.ini</span><br>
+                        │<br>
+                        └── <span class="file">Makefile</span> <span class="comment">--> Généré automatiquement par OMNeT++</span>
+                    </div>
+                </div>
+
+                <!-- SEMAINE 4 -->
+                <h2><i class="fas fa-calendar-week"></i> Semaine 4 : Chiffrement symétrique</h2>
+
+                <div class="week-section animate-on-scroll">
+                    <h3><i class="fas fa-lock"></i> VII - Simulation d'échange symétrique chiffré avec clé Diffie-Hellman</h3>
+                    <p>Extension de la simulation existante pour intégrer un échange de messages chiffrés symétriquement, en présence d'un attaquant passif E.</p>
+                    
+                    <ul class="activity-list">
+                        <li>Reprise du projet DHS : les nœuds A et B génèrent une clé commune via Diffie-Hellman</li>
+                        <li>Implémentation d'un chiffrement simplifié de type AES</li>
+                        <li>A chiffre le message M avec la clé key : <strong>C = Es(M)</strong> (Es = chiffrement avec la clé s = key)</li>
+                        <li>B reçoit C et déchiffre avec la même clé : <strong>M = Es⁻¹(C)</strong></li>
+                    </ul>
+
+                    <div class="solution-box">
+                        <strong>Résultats :</strong>
+                        <ul>
+                            <li>Le message est correctement chiffré, transmis, puis déchiffré</li>
+                            <li>E ne peut lire le message → la confidentialité est assurée</li>
+                            <li>Simulation réussie d'un échange sécurisé sur un canal non sécurisé</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2><i class="fas fa-tools"></i> Technologies utilisées</h2>
+                <div class="tech-grid animate-on-scroll">
+                    <div class="tech-item">
+                        <i class="fab fa-linux"></i>
+                        <h4>Debian 12</h4>
+                        <p>Système d'exploitation</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-network-wired"></i>
+                        <h4>OMNeT++</h4>
+                        <p>Simulateur de réseaux</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <h4>NS-3</h4>
+                        <p>Simulateur de réseaux</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-code"></i>
+                        <h4>C++ / NED</h4>
+                        <p>Langages de programmation</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-key"></i>
+                        <h4>Diffie-Hellman</h4>
+                        <p>Protocole d'échange de clés</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-lock"></i>
+                        <h4>AES</h4>
+                        <p>Chiffrement symétrique</p>
+                    </div>
+                </div>
+
+                <!-- Documentation technique -->
+                <div class="pdf-section animate-on-scroll" style="margin-top: 3rem; background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+                    <h2 style="color: #B87333; margin-bottom: 1.5rem;"><i class="fas fa-file-pdf"></i> Documentation Technique</h2>
+                    <div class="pdf-container">
+                        <iframe src="documents/Documentation-Stage-1ere-Annee.pdf" width="100%" height="600px" style="border: none; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);"></iframe>
+                    </div>
+                    <div style="margin-top: 1rem; text-align: center;">
+                        <a href="documents/Documentation-Stage-1ere-Annee.pdf" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Télécharger la documentation
+                        </a>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="projets.html" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Retour aux projets</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <a href="conditions-utilisation.html">Conditions d'utilisation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

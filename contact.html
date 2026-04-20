@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="projets.html" class="nav-link">Projets</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh; background: var(--gradient-primary); padding-top: 80px;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">Contact</h1>
+            <p class="animate-slide-up">N'hésitez pas à me contacter pour toute opportunité ou question</p>
+        </div>
+    </section>
+
+    <section class="section contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Me Contacter</h2>
+            <div class="contact-content animate-on-scroll">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <p>Je suis actuellement à la recherche d'opportunités de stage et d'alternance dans le domaine de l'infrastructure et des réseaux. N'hésitez pas à me contacter !</p>
+                    
+                    <div class="contact-links">
+                        <a href="mailto:naoufalessaidi7@gmail.com" class="contact-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>naoufalessaidi7@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank" class="contact-link">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="https://formspree.io/f/essaidinaoufel3@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="Nouveau message depuis le Portfolio">
+                        <input type="hidden" name="_next" value="https://votre-site.com/contact.html?success=true">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" placeholder="Sujet de votre message" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                    <div id="form-success" style="display: none; background: #d4edda; color: #155724; padding: 1rem; border-radius: 8px; margin-top: 1rem; text-align: center;">
+                        <i class="fas fa-check-circle"></i> Message envoyé avec succès ! Je vous répondrai bientôt.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+

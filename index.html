@@ -1,0 +1,234 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Naoufal ES-SAIDI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="projets.html" class="nav-link">Projets</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <i class="fas fa-graduation-cap"></i> BTS SIO SISR
+            </div>
+            <h1 class="animate-fade-in">Bonjour, je m'appelle <span class="highlight-text">Naoufal ES-SAIDI</span></h1>
+            <p class="hero-subtitle animate-slide-up">Étudiant en BTS SIO</p>
+            <div class="hero-buttons animate-bounce-in">
+                <a href="documents/cv.pdf" class="btn btn-primary"><i class="fas fa-download"></i> Mon CV</a>
+                <a href="contact.html" class="btn btn-secondary"><i class="fas fa-envelope"></i> Me contacter</a>
+            </div>
+            <div class="hero-social animate-fade-in-delay">
+                <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:naoufalessaidi7@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section presentation">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Présentation</h2>
+            <div class="presentation-content animate-on-scroll">
+                <div class="presentation-image">
+                    <div class="image-wrapper">
+                        <img src="images/photo-de-profil.jpg" alt="Photo de profil" onerror="this.src='https://via.placeholder.com/250?text=Photo'">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="presentation-text">
+                    <h3>À propos de moi</h3>
+                    <p><i class="fas fa-quote-left quote-icon"></i> Passionné par l'informatique et attiré par les réseaux, j'ai choisi le BTS SIO SISR pour allier théorie et pratique. Cette formation me permet d'acquérir des compétences solides en administration système, gestion de réseaux et cybersécurité.</p>
+                    <p>Je souhaite me spécialiser dans le domaine des réseaux et de la sécurité informatique. Mon objectif est de devenir un professionnel capable de concevoir, déployer et sécuriser des infrastructures informatiques.</p>
+                    <div class="skills-tags">
+                        <span class="skill-tag"><i class="fas fa-server"></i> Administration Système</span>
+                        <span class="skill-tag"><i class="fas fa-network-wired"></i> Réseaux</span>
+                        <span class="skill-tag"><i class="fas fa-shield-alt"></i> Cybersécurité</span>
+                        <span class="skill-tag"><i class="fas fa-database"></i> Bases de Données</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bts-info">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Ma Formation BTS SIO</h2>
+            <div class="bts-content animate-on-scroll">
+                <p class="bts-intro">Le BTS SIO (Services Informatiques aux Organisations) est un diplôme national de niveau Bac+2, destiné à former des techniciens spécialisés en informatique capables de répondre aux besoins informatiques des entreprises. Cette formation allie théorie et pratique à travers des cours, des projets et des stages en entreprise.</p>
+                
+                
+                <div class="bts-specializations">
+                    <div class="bts-card sisr active-spec">
+                        <div class="bts-card-icon"><i class="fas fa-server"></i></div>
+                        <h4>SISR → Solutions d'Infrastructure, Systèmes et Réseaux</h4>
+                        <p>Ma spécialité se concentre sur l'administration des réseaux, la sécurité des infrastructures, la gestion des serveurs et le déploiement de solutions d'infrastructure.</p>
+                        <div class="spec-badge">Ma spécialité</div>
+                    </div>
+                    <div class="bts-card slam">
+                        <div class="bts-card-icon"><i class="fas fa-code"></i></div>
+                        <h4>SLAM → Solutions Logicielles et Applications Métiers</h4>
+                        <p>Cette spécialité forme au développement d'applications, à la conception de logiciels, aux applications web et mobiles, et à la gestion de bases de données.</p>
+                    </div>
+                </div>
+
+                <div class="formation-details animate-on-scroll">
+                    <h2 class="section-title">Compétences clés en SISR</h2>
+                    <div class="competences-grid">
+                        <div class="competence-item">
+                            <div class="competence-icon"><i class="fas fa-network-wired"></i></div>
+                            <h4>Administration Réseau</h4>
+                            <p>Configuration et gestion de réseaux locaux (LAN), mise en place de VLANs, routage et commutation.</p>
+                        </div>
+                        <div class="competence-item">
+                            <div class="competence-icon"><i class="fas fa-server"></i></div>
+                            <h4>Gestion de Serveurs</h4>
+                            <p>Installation et administration de serveurs Windows et Linux, virtualisation, Active Directory.</p>
+                        </div>
+                        <div class="competence-item">
+                            <div class="competence-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h4>Cybersécurité</h4>
+                            <p>Sécurisation des infrastructures, pare-feu, VPN, détection d'intrusions et gestion des accès.</p>
+                        </div>
+                        <div class="competence-item">
+                            <div class="competence-icon"><i class="fas fa-chart-line"></i></div>
+                            <h4>Supervision & Monitoring</h4>
+                            <p>Monitoring des infrastructures avec Zabbix, Centreon, GLPI pour assurer la disponibilité des services.</p>
+                        </div>
+                        <div class="competence-item">
+                            <div class="competence-icon"><i class="fas fa-cloud"></i></div>
+                            <h4>Virtualisation</h4>
+                            <p>Déploiement et gestion d'environnements virtualisés avec VMware, Hyper-V et solutions de conteneurisation.</p>
+                        </div>
+                        <div class="competence-item">
+                            <div class="competence-icon"><i class="fas fa-terminal"></i></div>
+                            <h4>Scripting & Automatisation</h4>
+                            <p>Automatisation des tâches avec PowerShell, Bash, scripts de déploiement et configuration automatisée.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section certifications">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Certification</h2>
+            <div class="cert-grid animate-on-scroll" style="justify-content: center;">
+                <div class="cert-card featured-cert" style="max-width: 450px;">
+                    <div class="cert-badge"><i class="fas fa-award"></i> Certifié</div>
+                    <div class="cert-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>PIX</h3>
+                    <p>Certification des compétences numériques validée par l'État français.</p>
+                    <a href="./documents/certification-pix.pdf" class="btn btn-primary" target="_blank"><i class="fas fa-file-pdf"></i> Voir l'attestation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section parcours">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Mon Parcours Scolaire</h2>
+            <div class="timeline animate-on-scroll">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - 2026</span>
+                        <h3>BTS SIO SISR</h3>
+                        <p>BTS Services Informatiques aux Organisations option Solutions d'Infrastructure, Systèmes et Réseaux.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020</span>
+                        <h3>Baccalauréat Scientifique</h3>
+                        <p>Baccalauréat Scientifique option Physique Chimie.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">2017</span>
+                        <h3>Brevet des Collèges</h3>
+                        <p>Diplôme National du Brevet avec mention.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Projets</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="projets.html" class="nav-link active">Projets</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in"><i class="fas fa-project-diagram"></i> Mes Projets</h1>
+            <p class="animate-slide-up">Découvrez l'ensemble de mes réalisations professionnelles et pédagogiques</p>
+        </div>
+    </section>
+
+    <section class="section projets">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Tous mes projets</h2>
+            
+            <div class="tabs animate-on-scroll">
+                <button class="tab-btn active" data-tab="pedagogique">
+                    <i class="fas fa-graduation-cap"></i> Projets Pédagogiques
+                </button>
+                <button class="tab-btn" data-tab="entreprise">
+                    <i class="fas fa-briefcase"></i> Projets en Entreprise
+                </button>
+            </div>
+
+            <div class="tab-content" id="pedagogique">
+                <div class="projects-grid animate-on-scroll">
+                    <div class="project-card">
+                        <div class="project-image stage-image">
+                            <img src="images/cub.jpg" alt="Context CUB">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category"><i class="fas fa-folder"></i> Infrastructure</span>
+                            <h3>Context CUB</h3>
+                            <p>Infrastructure réseau de l'agence de Marrakech pour la société CUB. Architecture sécurisée avec VLANs, firewall Stormshield, Active Directory, DNS, DHCP et supervision.</p>
+                            <div class="project-tags">
+                                <span class="tag">Réseau</span>
+                                <span class="tag">Stormshield</span>
+                                <span class="tag">Active Directory</span>
+                            </div>
+                            <a href="projets/context-cub.html" class="btn btn-primary"><i class="fas fa-eye"></i> Voir le projet</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image stage-image">
+                            <img src="images/maison des ligue.png" alt="Projet M2L">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category"><i class="fas fa-network-wired"></i> Infrastructure</span>
+                            <h3>Projet M2L</h3>
+                            <p>Création d'une solution complète pour la Maison des Ligues de Lorraine. Gestion des réservations, des adhérents et des événements sportifs.</p>
+                            <div class="project-tags">
+                                <span class="tag">Application Web</span>
+                                <span class="tag">Base de données</span>
+                                <span class="tag">Gestion</span>
+                            </div>
+                            <a href="projets/projet-m2l.html" class="btn btn-primary"><i class="fas fa-eye"></i> Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="entreprise" style="display: none;">
+                <div class="projects-grid animate-on-scroll">
+                    <div class="project-card">
+                        <div class="project-image stage-image">
+                            <img src="images/stage.png" alt="Stage Université de Limoges">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category"><i class="fas fa-building"></i> Stage 1ère année</span>
+                            <h3>Faculté des Sciences et Techniques</h3>
+                            <p>Stage à la Faculté des Sciences et Techniques de l'Université de Limoges. Simulation de réseaux avec OMNeT++ et NS-3, implémentation du protocole Diffie-Hellman.</p>
+                            <div class="project-tags">
+                                <span class="tag">Stage</span>
+                                <span class="tag">OMNeT++</span>
+                                <span class="tag">Diffie-Hellman</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="stage1-rapport.html" class="btn btn-primary"><i class="fas fa-file-alt"></i> Rapport</a>
+                                <a href="documents/Documentation-Stage-1ere-Annee.pdf" class="btn btn-secondary" target="_blank"><i class="fas fa-download"></i> Doc technique</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image stage-image">
+                            <img src="images/stage.png" alt="Stage Université de Limoges">
+                        </div>
+                        <div class="project-content">
+                            <span class="project-category"><i class="fas fa-building"></i> Stage 2ème année</span>
+                            <h3>Faculté des Sciences et Techniques</h3>
+                            <p>Stage à la Faculté des Sciences et Techniques de l'Université de Limoges. Reconnaissance automatique de chiffres et de panneaux routiers par Deep Learning (CNN, MNIST, GTSRB).</p>
+                            <div class="project-tags">
+                                <span class="tag">Stage</span>
+                                <span class="tag">Deep Learning</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="stage2-rapport.html" class="btn btn-primary"><i class="fas fa-file-alt"></i> Rapport</a>
+                                <a href="documents/DOCUMENTATION_TECHNIQUE_Stage2.pdf" class="btn btn-secondary" target="_blank"><i class="fas fa-download"></i> Doc technique</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Tabs functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.dataset.tab;
+                
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                tabContents.forEach(content => {
+                    content.style.display = content.id === tabId ? 'block' : 'none';
+                });
+            });
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+

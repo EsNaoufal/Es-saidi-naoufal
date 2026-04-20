@@ -1,0 +1,321 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="projets.html" class="nav-link">Projets</a>
+                <a href="documentation.html" class="nav-link active">Documentation</a>
+                <a href="competences.html" class="nav-link">Compétences</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">Documentations</h1>
+            <p class="animate-slide-up">Mes compétences techniques et documentations sur les technologies SISR</p>
+        </div>
+    </section>
+
+    <section class="section documentation">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Ateliers Professionnels</h2>
+            
+            <!-- Filtres par catégorie -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="supervision">Supervision</button>
+                <button class="filter-btn" data-filter="reseau">Réseau</button>
+                <button class="filter-btn" data-filter="serveurs">Serveurs</button>
+                <button class="filter-btn" data-filter="windows">Windows</button>
+                <button class="filter-btn" data-filter="securite">Sécurité</button>
+            </div>
+
+            <div class="ateliers-grid animate-on-scroll">
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-exchange-alt" style="color: #1E88E5;"></i>
+                    </div>
+                    <h3>Protocole RIP</h3>
+                    <p class="atelier-intro">Protocole de routage dynamique à vecteur de distance.</p>
+                    <a href="docs/rip.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-network-wired" style="color: #00A4EF;"></i>
+                    </div>
+                    <h3>DHCP</h3>
+                    <p class="atelier-intro">Attribution automatique d'adresses IP aux équipements réseau.</p>
+                    <a href="docs/dhcp.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-globe" style="color: #4CAF50;"></i>
+                    </div>
+                    <h3>DNS</h3>
+                    <p class="atelier-intro">Résolution de noms de domaine en adresses IP.</p>
+                    <a href="docs/dns.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="windows">
+                    <div class="atelier-icon">
+                        <i class="fas fa-users-cog" style="color: #0078D4;"></i>
+                    </div>
+                    <h3>Active Directory</h3>
+                    <p class="atelier-intro">Gestion centralisée des utilisateurs et stratégies de groupe.</p>
+                    <a href="docs/active-directory.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="serveurs">
+                    <div class="atelier-icon">
+                        <i class="fas fa-feather-alt" style="color: #D22128;"></i>
+                    </div>
+                    <h3>Apache</h3>
+                    <p class="atelier-intro">Installation et configuration d'un serveur web.</p>
+                    <a href="docs/apache.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="supervision">
+                    <div class="atelier-icon">
+                        <i class="fas fa-ticket-alt" style="color: #FEC72F;"></i>
+                    </div>
+                    <h3>GLPI</h3>
+                    <p class="atelier-intro">Gestion de parc informatique et helpdesk.</p>
+                    <a href="docs/glpi.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="supervision">
+                    <div class="atelier-icon">
+                        <i class="fas fa-chart-line" style="color: #D40000;"></i>
+                    </div>
+                    <h3>Zabbix</h3>
+                    <p class="atelier-intro">Supervision et monitoring d'infrastructure en temps réel.</p>
+                    <a href="docs/zabbix.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="supervision">
+                    <div class="atelier-icon">
+                        <i class="fas fa-desktop" style="color: #FF6B35;"></i>
+                    </div>
+                    <h3>Centreon</h3>
+                    <p class="atelier-intro">Plateforme de supervision réseau et applicative.</p>
+                    <a href="docs/centreon.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="supervision">
+                    <div class="atelier-icon">
+                        <i class="fas fa-chart-bar" style="color: #777BB4;"></i>
+                    </div>
+                    <h3>Supervision Apache2 et PHP</h3>
+                    <p class="atelier-intro">Monitoring des services web Apache et PHP.</p>
+                    <a href="docs/supervision-apache-php.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="securite">
+                    <div class="atelier-icon">
+                        <i class="fas fa-fire" style="color: #FF4500;"></i>
+                    </div>
+                    <h3>Firewall Stormshield</h3>
+                    <p class="atelier-intro">Sécurisation réseau avec pare-feu et VPN.</p>
+                    <a href="docs/stormshield.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="securite">
+                    <div class="atelier-icon">
+                        <i class="fas fa-shield-alt" style="color: #E94E1B;"></i>
+                    </div>
+                    <h3>Wallix Bastion</h3>
+                    <p class="atelier-intro">Gestion des accès privilégiés et traçabilité.</p>
+                    <a href="docs/wallix-bastion.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="securite">
+                    <div class="atelier-icon">
+                        <i class="fas fa-key" style="color: #8E44AD;"></i>
+                    </div>
+                    <h3>PKI</h3>
+                    <p class="atelier-intro">Infrastructure à clés publiques et certificats numériques.</p>
+                    <a href="docs/pki.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="serveurs">
+                    <div class="atelier-icon">
+                        <i class="fas fa-sync-alt" style="color: #3498DB;"></i>
+                    </div>
+                    <h3>Réplication BDD</h3>
+                    <p class="atelier-intro">Haute disponibilité et redondance des bases de données.</p>
+                    <a href="docs/replication-bdd.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="serveurs">
+                    <div class="atelier-icon">
+                        <i class="fas fa-server" style="color: #E34F26;"></i>
+                    </div>
+                    <h3>LAMP</h3>
+                    <p class="atelier-intro">Stack Linux, Apache, MySQL, PHP pour hébergement web.</p>
+                    <a href="docs/lamp.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-project-diagram" style="color: #1E88E5;"></i>
+                    </div>
+                    <h3>OSPF</h3>
+                    <p class="atelier-intro">Protocole de routage dynamique pour réseaux complexes.</p>
+                    <a href="docs/ospf.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="securite">
+                    <div class="atelier-icon">
+                        <i class="fas fa-user-shield" style="color: #43A047;"></i>
+                    </div>
+                    <h3>RADIUS</h3>
+                    <p class="atelier-intro">Authentification centralisée des utilisateurs réseau.</p>
+                    <a href="docs/radius.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-bezier-curve" style="color: #7B1FA2;"></i>
+                    </div>
+                    <h3>STP</h3>
+                    <p class="atelier-intro">Prévention des boucles réseau et redondance des liens.</p>
+                    <a href="docs/stp.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-random" style="color: #F57C00;"></i>
+                    </div>
+                    <h3>HSRP</h3>
+                    <p class="atelier-intro">Haute disponibilité des passerelles réseau.</p>
+                    <a href="docs/hsrp.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="reseau">
+                    <div class="atelier-icon">
+                        <i class="fas fa-route" style="color: #00897B;"></i>
+                    </div>
+                    <h3>Legacy Inter-VLAN Routing</h3>
+                    <p class="atelier-intro">Routage inter-VLAN traditionnel avec interfaces physiques.</p>
+                    <a href="docs/legacy-intervlan.html" class="atelier-link">Voir le rapport</a>
+                </div>
+
+                <div class="atelier-card" data-category="securite">
+                    <div class="atelier-icon">
+                        <i class="fas fa-shield-alt" style="color: #5C6BC0;"></i>
+                    </div>
+                    <h3>VPN</h3>
+                    <p class="atelier-intro">Réseau privé virtuel pour sécuriser les connexions distantes.</p>
+                    <a href="docs/vpn.html" class="atelier-link">Voir le rapport</a>
+                </div>
+            </div>
+
+            <!-- Section À propos -->
+            <div class="atelier-about animate-on-scroll">
+                <h3>À propos des ateliers professionnels</h3>
+                <p>Les ateliers professionnels sont des projets pratiques réalisés dans le cadre de ma formation BTS SIO option SISR. Ils m'ont permis de mettre en application les connaissances théoriques acquises en cours et de développer des compétences techniques essentielles pour mon futur métier.</p>
+                <p>Chaque atelier est documenté dans un rapport détaillé qui présente la problématique, la méthodologie, les solutions techniques mises en œuvre et les résultats obtenus.</p>
+                <p><strong>Solutions d'Infrastructure, Systèmes et Réseaux</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Filtrage par catégorie
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const atelierCards = document.querySelectorAll('.atelier-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Retirer la classe active de tous les boutons
+                filterButtons.forEach(b => b.classList.remove('active'));
+                // Ajouter la classe active au bouton cliqué
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                atelierCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeIn 0.3s ease';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

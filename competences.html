@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences - Portfolio Naoufal ES-SAIDI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .intro-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid #B87333;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .intro-box p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+            margin: 0;
+        }
+        .competences-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        .competence-block {
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+            border-radius: 5px;
+            background: white;
+        }
+        .competence-block h3 {
+            color: #B87333;
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 2px solid #B87333;
+            padding-bottom: 0.5rem;
+        }
+        .competence-block h4 {
+            color: #666;
+            font-size: 0.9rem;
+            font-weight: normal;
+            margin-bottom: 0.8rem;
+            font-style: italic;
+        }
+        .competence-block ul {
+            list-style: disc;
+            margin-left: 1.5rem;
+            color: #444;
+            line-height: 1.7;
+            font-size: 0.9rem;
+        }
+        .competence-block li {
+            padding: 0.15rem 0;
+        }
+        .competence-block.centered {
+            grid-column: 1 / -1;
+            max-width: 50%;
+            margin: 0 auto;
+        }
+        @media (max-width: 768px) {
+            .competences-grid {
+                grid-template-columns: 1fr;
+            }
+            .competence-block.centered {
+                max-width: 100%;
+            }
+        }
+        .pdf-section {
+            margin-top: 3rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .pdf-section h2 {
+            color: #171717;
+            margin-bottom: 1.5rem;
+            font-size: 1.6rem;
+        }
+        .pdf-container {
+            margin-bottom: 1.5rem;
+        }
+        .pdf-download {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        @media (max-width: 768px) {
+            .competences-grid {
+                grid-template-columns: 1fr;
+            }
+            .competence-block {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="projets.html" class="nav-link">Projets</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                <a href="competences.html" class="nav-link active">Compétences</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in"><i class="fas fa-cogs"></i> Compétences Professionnelles</h1>
+            <p class="animate-slide-up">Synthèse de mes compétences acquises en BTS SIO SISR</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            
+            <div class="intro-box animate-on-scroll">
+                <p>Au cours de ma formation BTS SIO option SISR, j'ai développé un ensemble de compétences techniques couvrant les domaines des réseaux, de la cybersécurité, de la virtualisation, de la supervision et de l'administration système. Ces compétences ont été acquises à travers des projets pratiques, des ateliers professionnels et des stages en entreprise, me permettant d'intervenir efficacement sur des infrastructures informatiques variées.</p>
+            </div>
+
+            <div class="competences-grid">
+                <!-- 1. Réseaux -->
+                <div class="competence-block animate-on-scroll">
+                <h3><i class="fas fa-network-wired"></i> 1. Réseaux</h3>
+                <h4>Conception et Administration</h4>
+                <ul>
+                    <li>Configuration et gestion de réseaux locaux (LAN) et étendus (WAN)</li>
+                    <li>Routage dynamique (OSPF, RIP) et statique</li>
+                    <li>Segmentation réseau avec VLAN pour améliorer la sécurité</li>
+                    <li>Configuration de commutateurs et routeurs (Cisco)</li>
+                    <li>Mise en place et gestion de VPN pour des accès distants sécurisés</li>
+                    <li>Administration des protocoles DHCP, DNS</li>
+                </ul>
+            </div>
+
+            <!-- 2. Cybersécurité -->
+            <div class="competence-block animate-on-scroll">
+                <h3><i class="fas fa-shield-alt"></i> 2. Cybersécurité</h3>
+                <h4>Sécurisation des Infrastructures</h4>
+                <ul>
+                    <li>Configuration de pare-feu et gestion des accès (Stormshield)</li>
+                    <li>Mise en place de solutions de gestion des accès privilégiés (Wallix Bastion)</li>
+                    <li>Analyse et gestion des logs pour détecter les anomalies</li>
+                    <li>Application des protocoles sécurisés : HTTPS, SSH, SFTP</li>
+                    <li>Durcissement des systèmes Linux et Windows Server</li>
+                    <li>Gestion des domaines Active Directory</li>
+                </ul>
+            </div>
+
+            <!-- 3. Virtualisation -->
+            <div class="competence-block animate-on-scroll">
+                <h3><i class="fas fa-cloud"></i> 3. Virtualisation</h3>
+                <h4>Gestion d'Environnements Virtualisés</h4>
+                <ul>
+                    <li>Installation et configuration de Proxmox</li>
+                    <li>Création et gestion de machines virtuelles (VM)</li>
+                    <li>Optimisation des ressources physiques pour les VM</li>
+                    <li>Sauvegarde et restauration des VM</li>
+                    <li>Utilisation de Hyper-V</li>
+                </ul>
+            </div>
+
+            <!-- 4. Supervision -->
+            <div class="competence-block animate-on-scroll">
+                <h3><i class="fas fa-chart-line"></i> 4. Supervision</h3>
+                <h4>Suivi des Infrastructures</h4>
+                <ul>
+                    <li>Mise en place de GLPI pour la gestion du parc informatique</li>
+                    <li>Utilisation de Zabbix et Centreon pour surveiller les équipements et services</li>
+                    <li>Détection d'anomalies et génération d'alertes en temps réel</li>
+                    <li>Monitoring des performances réseau et système</li>
+                </ul>
+            </div>
+
+            <!-- 5. Systèmes -->
+            <div class="competence-block centered animate-on-scroll">
+                <h3><i class="fas fa-server"></i> 5. Systèmes</h3>
+                <h4>Administration Systèmes</h4>
+                <ul>
+                    <li>Installation et gestion de serveurs Linux (Debian, Ubuntu) et Windows Server</li>
+                    <li>Déploiement de serveurs LAMP (Linux, Apache, MariaDB, PHP)</li>
+                    <li>Administration des bases de données via phpMyAdmin et SQL</li>
+                    <li>Automatisation des tâches avec scripts Bash et PowerShell</li>
+                    <li>Gestion des sauvegardes et restauration des données</li>
+                    <li>Configuration de services DHCP en Failover / Load-balancing</li>
+                </ul>
+                </div>
+            </div>
+
+            <!-- Tableau de synthèse -->
+            <div class="pdf-section animate-on-scroll">
+                <h2><i class="fas fa-table"></i> Tableau de synthèse</h2>
+                <div class="pdf-container">
+                    <iframe src="documents/Tableau de synthèse - Epreuve E5 ES-SAIDI.pdf" width="100%" height="600px" style="border: none; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);"></iframe>
+                </div>
+                <div class="pdf-download">
+                    <a href="documents/Tableau de synthèse - Epreuve E5 ES-SAIDI.pdf" class="btn btn-primary" download>
+                        <i class="fas fa-file-pdf"></i> Tableau de synthèse
+                    </a>
+                    <a href="documents/Tableau de synthèse - Epreuve E5 ES-SAIDI.pdf" class="btn btn-secondary" download>
+                        <i class="fas fa-download"></i> Télécharger
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="competences.html">Compétences</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <p>Conditions d'utilisation</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

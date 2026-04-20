@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport de stage (2ème année) - Portfolio Naoufal ES-SAIDI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .project-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .project-content h2 {
+            color: var(--primary-color);
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+        .project-content h3 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .project-content p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        .intro-box {
+            background: linear-gradient(135deg, var(--light-bg) 0%, #fff 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--secondary-color);
+            margin-bottom: 2rem;
+        }
+        .week-section {
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .week-section h3 {
+            color: var(--secondary-color);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+        .week-section h4 {
+            color: var(--primary-color);
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        .activity-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .activity-list li {
+            padding: 0.6rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+            color: #555;
+            line-height: 1.6;
+        }
+        .activity-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .tech-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .tech-item:hover {
+            transform: translateY(-5px);
+        }
+        .tech-item i {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        .tech-item h4 {
+            margin: 0;
+            color: var(--primary-color);
+        }
+        .tech-item p {
+            margin: 0.5rem 0 0;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .skill-item {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 1.2rem 1.5rem;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .skill-item i {
+            font-size: 1.5rem;
+        }
+        .objective-box {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+        .objective-box p {
+            color: white;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="projets.html" class="nav-link active">Projets</a>
+                <a href="documentation.html" class="nav-link">Documentation</a>
+                <a href="veille.html" class="nav-link">Veille Technologique</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh; background: var(--gradient-primary); padding-top: 80px;">
+        <div class="hero-content">
+            <h1 class="animate-fade-in">Rapport de stage (2ème année)</h1>
+            <p class="animate-slide-up">Reconnaissance automatique de chiffres et de panneaux routiers par Deep Learning</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="project-content">
+                
+                <h2><i class="fas fa-info-circle"></i> Présentation du stage</h2>
+                <div class="intro-box">
+                    <p>Stage de deuxième année réalisé à la <strong>Faculté des Sciences et Techniques de l'Université de Limoges</strong>. Ce stage a porté sur la conception et l'implémentation de modèles de <strong>deep learning</strong> pour la reconnaissance automatique d'images.</p>
+                    <p>Le projet principal consistait à créer des programmes capables de reconnaître automatiquement des chiffres manuscrits (dataset MNIST) puis des panneaux de signalisation routière (dataset GTSRB), en utilisant des <strong>réseaux de neurones convolutifs (CNN)</strong>.</p>
+                </div>
+
+                <h2><i class="fas fa-calendar-week"></i> Semaine 1 et 2 : Reconnaissance des chiffres manuscrits (MNIST)</h2>
+                
+                <div class="objective-box">
+                    <p><strong>Objectif :</strong> Créer un programme capable de reconnaître automatiquement un chiffre manuscrit à partir d'une image, en utilisant un réseau de neurones convolutif (CNN) entraîné sur le dataset MNIST.</p>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-lightbulb"></i> Introduction et découverte</h3>
+                    <ul class="activity-list">
+                        <li>Présentation du sujet du stage et des objectifs du projet</li>
+                        <li>Compréhension du principe de reconnaissance de chiffres à partir d'images</li>
+                        <li>Découverte de l'utilisation du langage Python dans l'intelligence artificielle</li>
+                        <li>Introduction au deep learning et aux réseaux de neurones</li>
+                        <li>Consultation de la documentation FIDLE pour comprendre les bases du deep learning</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-cogs"></i> Mise en place de l'environnement</h3>
+                    <ul class="activity-list">
+                        <li>Installation de Python sur la machine de travail</li>
+                        <li>Installation du logiciel JupyterLab</li>
+                        <li>Configuration de l'environnement de développement</li>
+                        <li>Vérification du bon fonctionnement de JupyterLab</li>
+                        <li>Création d'un premier notebook Jupyter</li>
+                        <li>Tests simples en Python (affichage, calculs, import de bibliothèques)</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-book"></i> Apprentissage des outils</h3>
+                    <ul class="activity-list">
+                        <li>Prise en main de la bibliothèque Keras pour la conception et l'entraînement de réseaux de neurones</li>
+                        <li>Manipulation et prétraitement d'images numériques à l'aide de NumPy et OpenCV</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-database"></i> Travail sur les données</h3>
+                    <ul class="activity-list">
+                        <li>Analyse de la structure du dataset MNIST (format, dimensions, labels)</li>
+                        <li>Compréhension de la représentation numérique d'une image (pixels, niveaux de gris)</li>
+                        <li>Mise en œuvre de techniques de normalisation des données afin d'améliorer la stabilité et la vitesse d'apprentissage du modèle</li>
+                        <li>Adaptation du format des données aux exigences des réseaux de neurones convolutifs (ajout du canal)</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-brain"></i> Conception du modèle</h3>
+                    <ul class="activity-list">
+                        <li>Conception d'une architecture de réseau de neurones convolutif adaptée à un problème de classification d'images</li>
+                        <li>Utilisation de couches convolutives pour l'extraction automatique de caractéristiques visuelles</li>
+                        <li>Mise en œuvre de couches de pooling afin de réduire la dimension des données et limiter le surapprentissage</li>
+                        <li>Intégration de couches entièrement connectées pour la classification finale</li>
+                        <li>Utilisation de l'algorithme d'optimisation Adam pour l'ajustement automatique des poids du réseau</li>
+                    </ul>
+                </div>
+
+                <h2><i class="fas fa-calendar-week"></i> Semaine 3 et 4 : Approfondissement et découverte du dataset GTSRB</h2>
+                
+                <div class="objective-box">
+                    <p><strong>Objectif :</strong> Créer un programme capable de reconnaître automatiquement un panneau de signalisation routière à partir d'une image, en utilisant un réseau de neurones convolutif (CNN) entraîné sur le dataset GTSRB (German Traffic Sign Recognition Benchmark).</p>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-chart-line"></i> Amélioration du modèle MNIST</h3>
+                    <ul class="activity-list">
+                        <li>Amélioration du modèle de reconnaissance des chiffres manuscrits</li>
+                        <li>Modification des paramètres d'entraînement (epochs, batch size)</li>
+                        <li>Analyse des courbes accuracy et loss</li>
+                        <li>Ajout de couches Dropout pour limiter le surapprentissage</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-vial"></i> Tests et validation</h3>
+                    <ul class="activity-list">
+                        <li>Tests sur des images externes</li>
+                        <li>Adaptation du prétraitement pour correspondre au format MNIST</li>
+                        <li>Observation et analyse des erreurs de prédiction</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-road"></i> Découverte du dataset GTSRB</h3>
+                    <ul class="activity-list">
+                        <li>Découverte du dataset GTSRB pour la reconnaissance des panneaux routiers</li>
+                        <li>Étude des 43 classes de panneaux</li>
+                        <li>Compréhension des contraintes liées aux images en couleur</li>
+                        <li>Mise en place du chargement automatique des images et labels</li>
+                    </ul>
+                </div>
+
+                <h2><i class="fas fa-calendar-week"></i> Semaine 5 et 6 : Implémentation du modèle de reconnaissance des panneaux</h2>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-image"></i> Préparation des données</h3>
+                    <ul class="activity-list">
+                        <li>Prétraitement des images (redimensionnement, normalisation)</li>
+                        <li>Encodage des labels en one-hot</li>
+                        <li>Séparation des données en entraînement et validation</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-network-wired"></i> Conception et entraînement du modèle</h3>
+                    <ul class="activity-list">
+                        <li>Conception d'un réseau de neurones convolutif (CNN)</li>
+                        <li>Ajout de couches de convolution, pooling et denses</li>
+                        <li>Utilisation de la fonction Softmax pour la classification</li>
+                        <li>Compilation du modèle avec l'optimiseur Adam</li>
+                        <li>Entraînement du réseau et suivi des performances</li>
+                    </ul>
+                </div>
+
+                <div class="week-section">
+                    <h3><i class="fas fa-clipboard-check"></i> Évaluation et analyse</h3>
+                    <ul class="activity-list">
+                        <li>Évaluation sur le jeu de validation</li>
+                        <li>Tests sur des images personnelles</li>
+                        <li>Analyse des confusions entre panneaux similaires</li>
+                        <li>Identification des limites du modèle en conditions réelles</li>
+                        <li>Proposition d'améliorations possibles (augmentation de données, modèles plus profonds)</li>
+                    </ul>
+                </div>
+
+                <h2><i class="fas fa-tools"></i> Technologies utilisées</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <i class="fab fa-python"></i>
+                        <h4>Python</h4>
+                        <p>Langage de programmation</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-laptop-code"></i>
+                        <h4>JupyterLab</h4>
+                        <p>Environnement de développement</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-brain"></i>
+                        <h4>Keras</h4>
+                        <p>Framework Deep Learning</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-calculator"></i>
+                        <h4>NumPy</h4>
+                        <p>Calcul numérique</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-eye"></i>
+                        <h4>OpenCV</h4>
+                        <p>Traitement d'images</p>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-database"></i>
+                        <h4>MNIST & GTSRB</h4>
+                        <p>Datasets</p>
+                    </div>
+                </div>
+
+                <h2><i class="fas fa-file-pdf"></i> Documentation technique</h2>
+                <div class="pdf-section" style="background: #f8f9fa; padding: 2rem; border-radius: 15px; margin-top: 1.5rem;">
+                    <div class="pdf-viewer">
+                        <iframe src="documents/DOCUMENTATION_TECHNIQUE_Stage2.pdf" width="100%" height="600px" style="border: none; border-radius: 10px;"></iframe>
+                    </div>
+                    <div class="pdf-download" style="text-align: center; margin-top: 1.5rem;">
+                        <a href="documents/DOCUMENTATION_TECHNIQUE_Stage2.pdf" class="btn btn-primary" download="DOCUMENTATION_TECHNIQUE_Stage2.pdf">
+                            <i class="fas fa-download"></i> Télécharger la documentation PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="projets.html" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Retour aux projets</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <a href="index.html">Accueil</a>
+                    <a href="projets.html">Projets</a>
+                    <a href="veille.html">Veille Technologique</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="mailto:naoufalessaidi7@gmail.com">naoufalessaidi7@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/naoufal-es-saidi-9108243a5/" target="_blank">LinkedIn</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Mentions Légales</h3>
+                    <a href="mentions-legales.html">Mentions Légales</a>
+                    <a href="conditions-utilisation.html">Conditions d'utilisation</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Naoufal ES-SAIDI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

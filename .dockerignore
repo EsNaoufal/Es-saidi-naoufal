@@ -1,0 +1,47 @@
+# Fichiers et dossiers à ignorer lors de la construction Docker
+
+# Fichiers de développement
+.git
+.gitignore
+README.md
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Dossiers de dépendances
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Fichiers de cache
+.cache
+.parcel-cache
+
+# Fichiers de build
+dist
+build
+
+# Fichiers de l'éditeur
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Documentation
+*.md
